@@ -7,10 +7,11 @@ no randomness, no network, no model calls.
 
 import os
 
-# The excuse: one sentence, one breath. The twist is the staring
-# contest with the neighbour's parrot -- an absurd but oddly
-# believable way to lose a morning, with a concrete detail (the
-# kitchen window) and a payoff ("lost on points") inside the sentence.
+# The excuse: one sentence, one breath (127 chars, inside the 1-180
+# gate). The twist is the staring contest with the neighbour's
+# parrot -- an absurd but oddly believable way to lose a morning,
+# with a concrete detail (the kitchen window) and the payoff
+# ("lost on points") arriving inside the same sentence.
 EXCUSE = (
     "Sorry I missed standup \u2014 I got into a staring contest with "
     "my neighbour's parrot through the kitchen window and lost on points."
